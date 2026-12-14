@@ -1,0 +1,7 @@
+# One move per line. Examples:
+#   move e2 e4          (from square to square)
+#   move g1 forward 2   (forward / backward / left / right + number of squares)
+move e2 e4
+move e7 e5
+move g1 f3
+move b8 c6
